@@ -2,6 +2,8 @@
 
 An AI-powered study assistant that converts PDF or text notes into summaries, flashcards, quizzes, and a document-aware chat experience using Retrieval-Augmented Generation (RAG).
 
+## Live - https://study-buddy-six-gamma.vercel.app/
+
 ## ✨ Features
 
 - Upload PDF and text documents
