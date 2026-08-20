@@ -22,10 +22,6 @@ An AI-powered study assistant that converts PDF or text notes into summaries, fl
 | AI | Google Gemini API |
 | Authentication | JWT, bcrypt |
 
-<<<<<<< HEAD
-=======
-
->>>>>>> 87f94b66e32567363519678e5ad53244f3f53088
 ## 🚀 Run Locally
 
 ### 1. Clone the repository
